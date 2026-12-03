@@ -32,4 +32,4 @@ See `01-blink-serial.ino`. Pin and counter are declared as globals above `setup(
 
 ## Photo
 
-![Circuit with external LED lit](photo.jpg)
+![Circuit with external LED lit](blinking_led.jpg)
